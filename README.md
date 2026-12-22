@@ -35,7 +35,7 @@
 | ------------------ | --------------------------------------------------------------- |
 | Разметка и стили   | HTML5, CSS3 (Grid, Flexbox, Custom Properties, Nesting)         |
 | Скрипты            | TypeScript, Vanilla JS (ES6+)                                   |
-| Сборщик            | Vite 7, vite-imagetools, vite-plugin-image-optimizer            |
+| Сборщик            | Vite 8, vite-imagetools, vite-plugin-image-optimizer            |
 | PostCSS            | postcss-preset-env (stage 3), autoprefixer, cssnano             |
 | Unit-тесты         | Vitest, jsdom                                                   |
 | E2E тесты          | Cypress 15, cypress-axe, cypress-real-events                    |
@@ -49,6 +49,9 @@
 ## 🚀 Быстрый старт
 
 ### Установка
+
+Нужен Node.js 24.15.0 или новее в ветке 24 (также поддерживаются
+Node.js 22.22.3+ в ветке 22 и Node.js 26+).
 
 ```bash
 npm install
